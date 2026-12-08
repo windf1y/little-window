@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Browser stack",
+    "description": "Launch or reuse a debuggable Chrome and drive it over CDP. Nine tools cover tabs, navigation, snapshots, interaction, screenshots, JavaScript, cookies, network logs and raw CDP commands. Uses Node.js built-ins without an MCP server. Profiles and screenshots default to the home directory's .cache/dsh-cdp. Cookie values are masked unless reveal is requested. Disabling the plugin removes tools and stops reconnection; detached Chrome continues running until closed manually.",
+    "detail": "docs/DETAIL.md"
+  }
+}

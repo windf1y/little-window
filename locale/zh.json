@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "浏览器栈",
+    "description": "启动或复用可调试的 Chrome，通过 CDP 提供标签页、导航、快照、交互、截图、脚本、Cookie、网络日志和原始协议共九个工具。仅使用 Node.js 内置模块，无需 MCP 服务。默认将 profile 和截图放在主目录的 .cache/dsh-cdp 下。Cookie 值默认脱敏，可显式请求明文。停用插件会移除工具并停止重连；以 detached 模式启动的 Chrome 会继续运行，需手动关闭。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

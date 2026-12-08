@@ -1,0 +1,8 @@
+- insert:
+    - id: browser-stack
+      name: '@local/browser-stack'
+      config:
+        endpoint: 'http://127.0.0.1:9222'
+        autoLaunch: true
+        headless: false
+        windowSize: '1440,900'
